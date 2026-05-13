@@ -7,13 +7,13 @@ import { products as localProducts } from "@/lib/products";
 import Link from "next/link";
 
 export default function Store() {
-  const [products, setProducts] = useState([]);
-  const [cart, setCart] = useState([]);
+  const [products, setProducts] = useState<any[]>([]);
+  const [cart, setCart] = useState<any[]>([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [filter, setFilter] = useState("all");
   const [search, setSearch] = useState("");
-  const [selectedProduct, setSelectedProduct] = useState(null);
-  const [toast, setToast] = useState(null);
+  const [selectedProduct, setSelectedProduct] = useState<any>(null);
+  const [toast, setToast] = useState<string | null>(null);
 
   useEffect(() => {
     async function loadProducts() {
