@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blink_that - Get premium electronics delivered in 10 minutes.">
+    <title>Blink_that | Elite Tech Delivery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Professional Header -->
+    <header>
+        <div class="logo">Blink<span>_that</span></div>
+        <div class="search-container">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search gadgets, accessories..." id="searchInput">
+        </div>
+        <div class="cart-icon" onclick="App.toggleCart()">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <div class="cart-count" id="cartCount">0</div>
+        </div>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1>10-Minute Tech Delivery</h1>
+            <p>Premium Gadgets & Appliances. Arriving before your coffee gets cold.</p>
+            <div class="hero-badges">
+                <span><i class="fa-solid fa-bolt"></i> Lightning Fast</span>
+                <span><i class="fa-solid fa-shield-halved"></i> 100% Genuine</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter Bar -->
+    <nav class="category-tabs" id="categoryTabs">
+        <button class="tab active" data-category="all"><i class="fa-solid fa-border-all"></i> All Items</button>
+        <button class="tab" data-category="speakers"><i class="fa-solid fa-volume-high"></i> Speakers</button>
+        <button class="tab" data-category="accessories"><i class="fa-solid fa-headphones"></i> Accessories</button>
+        <button class="tab" data-category="peripherals"><i class="fa-solid fa-desktop"></i> Peripherals</button>
+        <button class="tab" data-category="gadgets"><i class="fa-solid fa-laptop"></i> Gadgets</button>
+        <button class="tab" data-category="appliances"><i class="fa-solid fa-blender"></i> Appliances</button>
+    </nav>
+
+    <!-- Main Content Grid -->
+    <main>
+        <section class="store-layout" id="shop">
+            <div class="product-grid" id="productGrid">
+                <!-- Dynamic Product Cards Injected Here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Blink<span>_that</span></h2>
+                <p>10-Minute Tech Delivery at your doorstep.</p>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-envelope"></i> <a href="mailto:maneeshsau2002@gmail.com">maneeshsau2002@gmail.com</a></p>
+                <p><i class="fa-solid fa-phone"></i> <a href="tel:+917044436272">+91-7044436272</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Blink_that. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Notification Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Floating WhatsApp Contact -->
+    <a href="https://wa.me/917044436272?text=I'd like to inquire about an order." class="whatsapp-float" target="_blank" aria-label="Contact on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Selection</h3>
+            <button class="close-btn" onclick="App.toggleCart()" style="background:none; border:none; cursor:pointer;">
+                <i class="fa-solid fa-xmark" style="font-size: 1.5rem;"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItemsList">
+            <!-- Dynamic Cart Items -->
+        </div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Estimated Total</span>
+                <span id="grandTotal">₹0</span>
+            </div>
+            <button class="checkout-btn" onclick="App.checkout()">Finalize Order</button>
+        </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div class="product-modal-overlay" id="productModalOverlay" onclick="App.closeProductDetails(event)">
+        <div class="product-modal-content" id="productModalContent" onclick="event.stopPropagation()">
+            <!-- Dynamic Content Injected via JS -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
